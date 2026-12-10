@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+runs/
+captures/
+yolo_data/
+yolo_runs/
+third_party/
+*.pt
+*.ts
+*.log
+calib_backup_*.json
+.DS_Store
